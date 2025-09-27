@@ -1,0 +1,28 @@
+Email → WhatsApp Notifier project 
+
+* What Your Project Does :
+
+Your project watches your Gmail inbox for new/unread emails.
+When a new email arrives, it automatically sends a WhatsApp notification (via Twilio’s WhatsApp Sandbox) to your phone number.
+
+So basically:
+📧 New Email in Gmail → 🖥️ Python Script detects → 📲 WhatsApp message alert.
+
+Example Flow :
+
+You receive a new Gmail:
+
+From: amazon.in
+
+Subject: Your Order Delivered
+
+Date: 2025-09-27 14:40
+
+Script detects it in next poll.
+
+You instantly get a WhatsApp:
+
+📧 New Email
+From: Amazon <no-reply@amazon.in>
+Subject: Your Order Delivered
+Time: 2025-09-27 14:40:00
